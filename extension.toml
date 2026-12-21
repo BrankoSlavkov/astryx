@@ -1,7 +1,7 @@
 id = "astryx-theme"
 name = "Astryx"
-version = "0.1.1"
+version = "0.1.2"
 schema_version = 1
 authors = ["WaveCo <https://github.com/BrankoSlavkov>"]
-description = "Dark theme for all the people who love to code in deep dark spaces."
+description = "A deep dark theme for Zed. For the best experience, pair Astryx with Source Code Pro."
 repository = "https://github.com/BrankoSlavkov/astryx"

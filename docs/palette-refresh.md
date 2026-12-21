@@ -1,4 +1,4 @@
-# Palette refresh: every change
+# Palette refresh for 0.1.1
 
 Applied to `themes/astryx.json`. Only the git status colours changed. Code editor colours, comments, chrome and every other key stay as they were.
 
